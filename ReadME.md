@@ -80,8 +80,7 @@ modal setup
 
 ### Local login
 ```bash
-pip install -U huggingface_hub
-huggingface-cli login   # paste hf_xxx...
+skip this part just skip do it manually for safety and safe the token in a notepad in a secure folder or keep it somewhere easily accessible but safe.  
 ```
 
 ### Environment variable
@@ -89,13 +88,13 @@ huggingface-cli login   # paste hf_xxx...
 **PowerShell**
 
 ```powershell
-$env:HUGGINGFACE_HUB_TOKEN = "hf_xxxxxxxxxxxxxxxxxx"
+
 ```
 
 **Git Bash**
 
 ```bash
-export HUGGINGFACE_HUB_TOKEN="hf_xxxxxxxxxxxxxxxxxx"
+ 
 ```
 
 ### Modal secret
@@ -108,8 +107,7 @@ modal secret create hf-token --from-env HUGGINGFACE_HUB_TOKEN
 ## 5) Run "Voice on Modal"
 
 ```bash
-modal run YOUR_MODAL_APP.py::YOUR_FUNCTION
-modal deploy YOUR_MODAL_APP.py
+ 
 ```
 
 ---
@@ -137,7 +135,7 @@ git clone git@github.com:YOUR_GH_USERNAME/modal-tooling.git
 cd modal-tooling
 python -m venv venv
 .\venv\Scripts\Activate.ps1
-pip install -U pip wheel
+ 
 pip install -r requirements.txt
 python start_jupyter_kernel.py
 ```
